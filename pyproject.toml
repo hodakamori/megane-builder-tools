@@ -30,7 +30,7 @@ megane-builder-tools = "megane_builder_tools.server:main"
 megane-builder-conformance = "megane_builder_tools.conformance.cli:main"
 
 [project.urls]
-Repository = "https://github.com/hodakamori/megane-builder-tools"
+Repository = "https://github.com/megane-labs/megane-builder-tools"
 Contract = "https://megane-labs.github.io/megane/dev/builder-tools"
 
 [build-system]
